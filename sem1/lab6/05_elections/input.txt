@@ -1,0 +1,3 @@
+Ivanov 10
+Petrov 5
+Ivanov 7

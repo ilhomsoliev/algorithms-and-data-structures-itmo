@@ -1,0 +1,5 @@
+n=5
+HeapSort: 0.000008 с
+QuickSort: 0.000010 с
+MergeSort: 0.000006 с
+InsertionSort: 0.000002 с

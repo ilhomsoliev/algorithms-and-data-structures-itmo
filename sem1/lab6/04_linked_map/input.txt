@@ -1,0 +1,8 @@
+7
+put one 1
+put two 2
+prev two
+next one
+get one
+delete one
+prev two

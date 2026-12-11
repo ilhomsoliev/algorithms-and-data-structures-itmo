@@ -1,0 +1,2 @@
+MergeSort: 0.000007 с
+InsertionSort: 0.000003 с
